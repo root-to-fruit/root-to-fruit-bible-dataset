@@ -51,7 +51,7 @@ Designed for **Retrieval-Augmented Generation (RAG)**, Christian study tools, ed
 | :--- | :--- | ---: | :--- |
 | `verses` | `data/verses_old_testament.jsonl`, `data/verses_new_testament.jsonl` | 31,102 | Verse-by-verse **B:E Project** plain-English essence, historical context, meaning, life lesson, cross-references, and Hebrew/Greek word notes |
 | `chapters` | `data/chapters.jsonl` | 1,189 | Chapter-level pastoral devotionals, reflection questions, practical life applications, and modern cultural relevance |
-| `glossary` | `data/glossary.jsonl` | 61 | A–Z plain-English Biblical & theological glossary definitions with Scripture references |
+| `glossary` | `data/glossary.jsonl` | 68 | A–Z plain-English Biblical & theological glossary definitions with Scripture references |
 | `guidance_topics` | `data/guidance_topics.jsonl` | 10 | Curated Comfort & Direction pastoral guides for real-life struggles (anxiety, burnout, forgiveness, grief, doubt, etc.) |
 
 ---
@@ -105,6 +105,7 @@ In the interest of complete honesty and scholarly humility:
 ## Live Companion Endpoints (Free, No Auth)
 
 - **Website & Free 66-Book PDF Study Guides:** https://root-to-fruit.faith/downloads
+- **Guided Reading Pathway & Genre Guide:** https://root-to-fruit.faith/start-here
 - **Hugging Face Dataset:** https://huggingface.co/datasets/root-to-fruit/root-to-fruit-bible-study
 - **GitHub Mirror:** https://github.com/root-to-fruit/root-to-fruit-bible-dataset
 - **Hybrid Agent Search (`/.well-known/search`):** `https://root-to-fruit.faith/.well-known/search?q={query}`
