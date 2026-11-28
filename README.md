@@ -1,0 +1,145 @@
+---
+license: cc-by-4.0
+language:
+  - en
+pretty_name: Root to Fruit — 66-Book Plain-English Bible Study Dataset
+size_categories:
+  - 10K<n<100K
+task_categories:
+  - question-answering
+  - text-retrieval
+  - text-generation
+tags:
+  - bible
+  - christianity
+  - theology
+  - scripture
+  - devotional
+  - rag
+  - pastoral
+  - education
+configs:
+  - config_name: verses
+    data_files:
+      - split: train
+        path: data/verses_*.jsonl
+  - config_name: chapters
+    data_files:
+      - split: train
+        path: data/chapters.jsonl
+  - config_name: glossary
+    data_files:
+      - split: train
+        path: data/glossary.jsonl
+  - config_name: guidance_topics
+    data_files:
+      - split: train
+        path: data/guidance_topics.jsonl
+---
+
+# Root to Fruit — 66-Book Plain-English Bible Study Dataset
+
+An open, structured, non-commercial Christian Bible study dataset covering **all 66 books, 1,189 chapters, and 31,102 verses** of the Bible, published by [Root to Fruit](https://root-to-fruit.faith) under the **Creative Commons Attribution 4.0 International (CC-BY-4.0)** licence.
+
+Designed for **Retrieval-Augmented Generation (RAG)**, Christian study tools, educational apps, and instruction fine-tuning — helping models explain Scripture with warmth, historical context, and clarity rather than dry academic jargon or hallucinated commentary.
+
+---
+
+## Dataset Summary
+
+| Config | File(s) | Rows | Description |
+| :--- | :--- | ---: | :--- |
+| `verses` | `data/verses_old_testament.jsonl`, `data/verses_new_testament.jsonl` | 31,102 | Verse-by-verse **B:E Project** plain-English essence, historical context, meaning, life lesson, cross-references, and Hebrew/Greek word notes |
+| `chapters` | `data/chapters.jsonl` | 1,189 | Chapter-level pastoral devotionals, reflection questions, practical life applications, and modern cultural relevance |
+| `glossary` | `data/glossary.jsonl` | 61 | A–Z plain-English Biblical & theological glossary definitions with Scripture references |
+| `guidance_topics` | `data/guidance_topics.jsonl` | 10 | Curated Comfort & Direction pastoral guides for real-life struggles (anxiety, burnout, forgiveness, grief, doubt, etc.) |
+
+---
+
+## Important Note on Bible Translation Text (Why Raw KJV Text Is Omitted)
+
+To keep this dataset 100% openly licensed under **CC-BY-4.0** worldwide (including in the United Kingdom, where the King James Version text is subject to Crown Patent rights administered by Cambridge University Press), **raw Bible translation text is intentionally omitted**.
+
+Every row is keyed by canonical Scripture reference (`reference`, `book`, `book_slug`, `chapter`, `verse`), allowing developers to join it seamlessly with any openly licensed or public-domain Bible translation (such as the Berean Standard Bible, World English Bible, or KJV where permitted).
+
+---
+
+## What Is the B:E Project?
+
+**B:E Project** stands for the **Bible:Essence Project** — whose aim is to provide a clear essence of the meaning of Scripture in plain English, rather than a heavy theological deep dive that can alienate everyday readers. It is written to illuminate Scripture, never to replace it.
+
+---
+
+## Schema
+
+### `verses` (`data/verses_old_testament.jsonl` & `data/verses_new_testament.jsonl`)
+- `id`: Unique slug (e.g. `"romans-8-28"`)
+- `reference`: Canonical reference (e.g. `"Romans 8:28"`, `"Psalm 23:1"`)
+- `testament`: `"Old Testament"` or `"New Testament"`
+- `book`, `book_slug`, `chapter`, `verse`
+- `be_project_essence`: Plain-English essence of the verse
+- `historical_context`: Cultural, literary, or historical background
+- `meaning`: Plain-English explanation of what the verse means
+- `life_lesson`: Practical spiritual takeaway
+- `see_also`: Related Scripture cross-references *(AI-assisted; see Methodology below)*
+- `original_language_notes`: Hebrew/Greek transliteration & Strong’s Concordance notes *(AI-assisted; see Methodology below)*
+- `source_url`: Canonical page on `https://root-to-fruit.faith`
+
+### `chapters` (`data/chapters.jsonl`)
+- `id`, `reference`, `testament`, `book`, `book_slug`, `chapter`
+- `devotional_title`, `devotional_body`, `reflection_questions`
+- `life_application`, `modern_relevance`
+- `source_url`, `markdown_api_url`
+
+---
+
+## Methodology & Authorship Transparency
+
+In the interest of complete honesty and scholarly humility:
+- The core Bible study — including the **B:E Project** plain-English essence, historical context, verse explanations, life lessons, devotionals, and practical applications — was researched and written by the creator of Root to Fruit after consulting YouVersion Bible study plans, Bible study books, reference websites, and cross-referenced multi-model AI research aids.
+- The **`see_also`** cross-references and **`original_language_notes`** (referencing Strong’s Exhaustive Concordance `H`/`G` numbers, Brown–Driver–Briggs Hebrew Lexicon, and Thayer’s Greek Lexicon) accompanying each verse were generated with AI assistance.
+- Readers and developers are warmly encouraged to examine the biblical text directly alongside these study notes. Full details are published at [root-to-fruit.faith/about#methodology](https://root-to-fruit.faith/about#methodology).
+
+---
+
+## Live Companion Endpoints (Free, No Auth)
+
+- **Website & Free 66-Book PDF Study Guides:** https://root-to-fruit.faith/downloads
+- **Hugging Face Dataset:** https://huggingface.co/datasets/root-to-fruit/root-to-fruit-bible-study
+- **GitHub Mirror:** https://github.com/root-to-fruit/root-to-fruit-bible-dataset
+- **Hybrid Agent Search (`/.well-known/search`):** `https://root-to-fruit.faith/.well-known/search?q={query}`
+- **Full Chapter Markdown/JSON API:** `https://root-to-fruit.faith/api/bible/{book}/{chapter}`
+- **API Documentation:** https://root-to-fruit.faith/api-docs
+- **Site Guide (`llms.txt`):** https://root-to-fruit.faith/llms.txt
+
+---
+
+## Quick Start (Python / Hugging Face `datasets`)
+
+```python
+from datasets import load_dataset
+
+verses = load_dataset("root-to-fruit/root-to-fruit-bible-study", "verses", split="train")
+chapters = load_dataset("root-to-fruit/root-to-fruit-bible-study", "chapters", split="train")
+print(verses[0]["reference"], "->", verses[0]["be_project_essence"])
+```
+
+---
+
+## Licence & Attribution
+
+This dataset is released under **Creative Commons Attribution 4.0 International (CC-BY-4.0)**. You are free to share, adapt, and use this dataset for RAG, research, education, or model training, provided you give appropriate credit and link back to **Root to Fruit** (`https://root-to-fruit.faith`).
+
+### Suggested Citation
+
+> Root to Fruit (2026). *Root to Fruit — 66-Book Plain-English Bible Study Dataset (B:E Project)*. Available at https://root-to-fruit.faith (CC-BY-4.0).
+
+```bibtex
+@dataset{root_to_fruit_2026,
+  author       = {{Root to Fruit}},
+  title        = {{Root to Fruit — 66-Book Plain-English Bible Study Dataset (B:E Project)}},
+  year         = {2026},
+  url          = {https://root-to-fruit.faith},
+  license      = {CC-BY-4.0}
+}
+```
