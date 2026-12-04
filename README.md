@@ -15,6 +15,7 @@ tags:
   - theology
   - scripture
   - devotional
+  - worship
   - rag
   - pastoral
   - education
@@ -102,16 +103,26 @@ In the interest of complete honesty and scholarly humility:
 
 ---
 
+## Paired Worship Music (3,567 Curated Chapter Pairings)
+
+Every single one of the **1,189 chapters** on [Root to Fruit](https://root-to-fruit.faith) — and via the live Chapter Markdown/JSON API (`/api/bible/{book}/{chapter}`) — is paired with **3 curated worship songs** (combining timeless classic hymns and contemporary UK/global worship & gospel songs, reviewed fortnightly).
+
+Designed as a **reflective devotional step before or after reading**, each pairing includes a short pastoral note connecting the song’s themes to the chapter and an outbound **Play on YouTube** link (zero copyrighted audio hosted, zero tracking cookies).
+
+---
+
 ## Live Companion Endpoints (Free, No Auth)
 
 - **Website & Free 66-Book PDF Study Guides:** https://root-to-fruit.faith/downloads
 - **Guided Reading Pathway & Genre Guide:** https://root-to-fruit.faith/start-here
+- **Printable Small-Group Guides (A4):** https://root-to-fruit.faith/group-guide
 - **Hugging Face Dataset:** https://huggingface.co/datasets/root-to-fruit/root-to-fruit-bible-study
 - **GitHub Mirror:** https://github.com/root-to-fruit/root-to-fruit-bible-dataset
+- **OpenAPI 3.1 Schema:** https://root-to-fruit.faith/openapi.json
 - **Hybrid Agent Search (`/.well-known/search`):** `https://root-to-fruit.faith/.well-known/search?q={query}`
-- **Full Chapter Markdown/JSON API:** `https://root-to-fruit.faith/api/bible/{book}/{chapter}`
+- **Full Chapter Markdown/JSON API (includes 3 paired worship songs per chapter):** `https://root-to-fruit.faith/api/bible/{book}/{chapter}`
 - **API Documentation:** https://root-to-fruit.faith/api-docs
-- **Site Guide (`llms.txt`):** https://root-to-fruit.faith/llms.txt
+- **Site Guides (`llms.txt` & `llms-full.txt`):** https://root-to-fruit.faith/llms.txt · https://root-to-fruit.faith/llms-full.txt
 
 ---
 
