@@ -40,6 +40,8 @@ configs:
 
 # Root to Fruit — 66-Book Plain-English Bible Study Dataset
 
+> **Root to Fruit helps people understand the Bible chapter by chapter — and respond to it through prayer, reflection, and worship.**
+
 An open, structured, non-commercial Christian Bible study dataset covering **all 66 books, 1,189 chapters, and 31,102 verses** of the Bible, published by [Root to Fruit](https://root-to-fruit.faith) under the **Creative Commons Attribution 4.0 International (CC-BY-4.0)** licence.
 
 Designed for **Retrieval-Augmented Generation (RAG)**, Christian study tools, educational apps, and instruction fine-tuning — helping models explain Scripture with warmth, historical context, and clarity rather than dry academic jargon or hallucinated commentary.
@@ -111,9 +113,12 @@ Designed as a **reflective devotional step before or after reading**, each pairi
 
 ---
 
-## Live Companion Endpoints (Free, No Auth)
+## Live Companion Endpoints & Free Resources (No Auth, Zero Tracking)
 
-- **Website & Free 66-Book PDF Study Guides:** https://root-to-fruit.faith/downloads
+- **Website & Free 66-Book PDFs, EPUB eBooks & Dual-Voice AudioBooks:** https://root-to-fruit.faith/downloads
+- **Bible:Essence Mobile App (Free, Offline, Ad-Free, Zero Personal Data Collected):** https://root-to-fruit.faith/app
+- **Worship Library & 20 Life-Theme Pages (`/worship/{theme}`):** https://root-to-fruit.faith/worship
+- **A–Z Biblical Glossary (68 Dedicated Term Pages `/terminology/{slug}`):** https://root-to-fruit.faith/terminology
 - **Guided Reading Pathway & Genre Guide:** https://root-to-fruit.faith/start-here
 - **Printable Small-Group Guides (A4):** https://root-to-fruit.faith/group-guide
 - **Hugging Face Dataset:** https://huggingface.co/datasets/root-to-fruit/root-to-fruit-bible-study
