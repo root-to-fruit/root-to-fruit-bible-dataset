@@ -99,15 +99,15 @@ Every row is keyed by canonical Scripture reference (`reference`, `book`, `book_
 ## Methodology & Authorship Transparency
 
 In the interest of complete honesty and scholarly humility:
-- The core Bible study — including the **B:E Project** plain-English essence, historical context, verse explanations, life lessons, devotionals, and practical applications — was researched and written by the creator of Root to Fruit after consulting YouVersion Bible study plans, Bible study books, reference websites, and cross-referenced multi-model AI research aids.
-- The **`see_also`** cross-references and **`original_language_notes`** (referencing Strong’s Exhaustive Concordance `H`/`G` numbers, Brown–Driver–Briggs Hebrew Lexicon, and Thayer’s Greek Lexicon) accompanying each verse were generated with AI assistance.
+- **Verse-by-Verse Research & Editorial Consensus:** Each verse across all 66 books was researched by gathering feedback from **five different AI models** alongside traditional study resources (YouVersion Bible study plans, Bible study books, and reference websites). The creator of Root to Fruit compared those responses to identify inaccuracies or inconsistencies and then **personally created, edited, and curated the final study content** — including the **B:E Project** plain-English essence, historical context, verse explanations, life lessons, devotionals, and practical applications — based on the consensus drawn from that multi-model feedback.
+- **AI-Assisted Companion Elements:** The **`see_also`** cross-references and **`original_language_notes`** (referencing Strong’s Exhaustive Concordance `H`/`G` numbers, Brown–Driver–Briggs Hebrew Lexicon, and Thayer’s Greek Lexicon) accompanying each verse were generated with AI assistance. The free companion AudioBooks hosted on Root to Fruit are narrated using natural British English AI neural voices.
 - Readers and developers are warmly encouraged to examine the biblical text directly alongside these study notes. Full details are published at [root-to-fruit.faith/about#methodology](https://root-to-fruit.faith/about#methodology).
 
 ---
 
 ## Paired Worship Music (3,567 Curated Chapter Pairings)
 
-Every single one of the **1,189 chapters** on [Root to Fruit](https://root-to-fruit.faith) — and via the live Chapter Markdown/JSON API (`/api/bible/{book}/{chapter}`) — is paired with **3 curated worship songs** (combining timeless classic hymns and contemporary UK/global worship & gospel songs, reviewed fortnightly).
+Every single one of the **1,189 chapters** on [Root to Fruit](https://root-to-fruit.faith) — and via the live Chapter Markdown/JSON API (`/api/bible/{book}/{chapter}`) — is paired with **3 curated worship songs** (combining timeless classic hymns and contemporary UK/global worship & gospel songs, periodically reviewed).
 
 Designed as a **reflective devotional step before or after reading**, each pairing includes a short pastoral note connecting the song’s themes to the chapter and an outbound **Play on YouTube** link (zero copyrighted audio hosted, zero tracking cookies).
 
