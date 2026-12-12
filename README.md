@@ -116,11 +116,15 @@ Designed as a **reflective devotional step before or after reading**, each pairi
 ## Live Companion Endpoints & Free Resources (No Auth, Zero Tracking)
 
 - **Website & Free 66-Book PDFs, EPUB eBooks & Dual-Voice AudioBooks:** https://root-to-fruit.faith/downloads
+- **7-Day Reading Plans & 6-Week Small-Group Packs (A4 Printable):** https://root-to-fruit.faith/plans
 - **Bible:Essence Mobile App (Free, Offline, Ad-Free, Zero Personal Data Collected):** https://root-to-fruit.faith/app
-- **Worship Library & 20 Life-Theme Pages (`/worship/{theme}`):** https://root-to-fruit.faith/worship
+- **Worship Library, 20 Life-Theme Pages (`/worship/{theme}`) & Permanent Song Archive (`/worship/archive`):** https://root-to-fruit.faith/worship
 - **A–Z Biblical Glossary (68 Dedicated Term Pages `/terminology/{slug}`):** https://root-to-fruit.faith/terminology
 - **Guided Reading Pathway & Genre Guide:** https://root-to-fruit.faith/start-here
 - **Printable Small-Group Guides (A4):** https://root-to-fruit.faith/group-guide
+- **Live AudioBook Manifest (JSON — 349+ Chapters Across 12 Complete Books & Growing):** https://root-to-fruit.faith/api/audio-manifest
+- **Live AudioBook & Podcast RSS 2.0 Feed:** https://root-to-fruit.faith/audio-feed.xml
+- **Official Media CDN (Cloudflare R2 — PDFs, EPUBs, AudioBooks & Android APK):** `https://pub-8f31492ca01b458397899843e6260f60.r2.dev`
 - **Hugging Face Dataset:** https://huggingface.co/datasets/root-to-fruit/root-to-fruit-bible-study
 - **GitHub Mirror:** https://github.com/root-to-fruit/root-to-fruit-bible-dataset
 - **OpenAPI 3.1 Schema:** https://root-to-fruit.faith/openapi.json
@@ -128,6 +132,8 @@ Designed as a **reflective devotional step before or after reading**, each pairi
 - **Full Chapter Markdown/JSON API (includes 3 paired worship songs per chapter):** `https://root-to-fruit.faith/api/bible/{book}/{chapter}`
 - **API Documentation:** https://root-to-fruit.faith/api-docs
 - **Site Guides (`llms.txt` & `llms-full.txt`):** https://root-to-fruit.faith/llms.txt · https://root-to-fruit.faith/llms-full.txt
+
+*Dataset and companion links last verified and updated: 12 December 2026.*
 
 ---
 
