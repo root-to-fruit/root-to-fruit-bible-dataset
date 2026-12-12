@@ -115,7 +115,8 @@ Designed as a **reflective devotional step before or after reading**, each pairi
 
 ## Live Companion Endpoints & Free Resources (No Auth, Zero Tracking)
 
-- **Website & Free 66-Book PDFs, EPUB eBooks & Dual-Voice AudioBooks:** https://root-to-fruit.faith/downloads
+- **Free Dual-Voice Bible AudioBooks (Stream or Download `.m4a`):** https://root-to-fruit.faith/audiobooks
+- **Website & Free 66-Book PDFs & EPUB eBooks:** https://root-to-fruit.faith/downloads
 - **7-Day Reading Plans & 6-Week Small-Group Packs (A4 Printable):** https://root-to-fruit.faith/plans
 - **Bible:Essence Mobile App (Free, Offline, Ad-Free, Zero Personal Data Collected):** https://root-to-fruit.faith/app
 - **Worship Library, 20 Life-Theme Pages (`/worship/{theme}`) & Permanent Song Archive (`/worship/archive`):** https://root-to-fruit.faith/worship
