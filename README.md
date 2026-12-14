@@ -124,7 +124,7 @@ Designed as a **reflective devotional step before or after reading**, each pairi
 - **Guided Reading Pathway & Genre Guide:** https://root-to-fruit.faith/start-here
 - **Printable Small-Group Guides (A4):** https://root-to-fruit.faith/group-guide
 - **Live AudioBook Manifest (JSON — 349+ Chapters Across 12 Complete Books & Growing):** https://root-to-fruit.faith/api/audio-manifest
-- **Live AudioBook & Podcast RSS 2.0 Feed:** https://root-to-fruit.faith/audio-feed.xml
+- **Live AudioBook & Podcast RSS 2.0 Feed:** https://root-to-fruit.faith/audio-feed.xml (also on [Spotify](https://open.spotify.com/show/5rKB50OHTH0vWcHaZkQoZi) & [Amazon Music](https://music.amazon.co.uk/podcasts/87de4f25-2242-492e-84db-aa6618c1b506))
 - **Official Media CDN (Cloudflare R2 — PDFs, EPUBs, AudioBooks & Android APK):** `https://pub-8f31492ca01b458397899843e6260f60.r2.dev`
 - **Hugging Face Dataset:** https://huggingface.co/datasets/root-to-fruit/root-to-fruit-bible-study
 - **GitHub Mirror:** https://github.com/root-to-fruit/root-to-fruit-bible-dataset
@@ -134,7 +134,7 @@ Designed as a **reflective devotional step before or after reading**, each pairi
 - **API Documentation:** https://root-to-fruit.faith/api-docs
 - **Site Guides (`llms.txt` & `llms-full.txt`):** https://root-to-fruit.faith/llms.txt · https://root-to-fruit.faith/llms-full.txt
 
-*Dataset and companion links last verified and updated: 12 December 2026.*
+*Dataset and companion links last verified and updated: 14 December 2026.*
 
 ---
 
