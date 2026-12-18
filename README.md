@@ -111,21 +111,26 @@ Every single one of the **1,189 chapters** on [Root to Fruit](https://root-to-fr
 
 Designed as a **reflective devotional step before or after reading**, each pairing includes a short pastoral note connecting the song’s themes to the chapter and an outbound **Play on YouTube** link (zero copyrighted audio hosted, zero tracking cookies).
 
+### Original Songs Inspired by Scripture
+
+Alongside the curated pairings, Root to Fruit is writing **original worship songs for individual Bible chapters** — **58 chapters so far** (including Psalm 23, Romans 8, John 3, Philippians 4, Isaiah 40 and Micah 6), each with full lyrics, a Scripture connection explaining how the song relates to specific verses, and a free `.m4a` download at https://root-to-fruit.faith/songs. Lyrics are written by Root to Fruit; vocals and music are currently AI-generated. These songs are devotional responses inspired by Scripture, not Scripture itself, and are not included in this dataset.
+
 ---
 
 ## Live Companion Endpoints & Free Resources (No Auth, Zero Tracking)
 
-- **Free Dual-Voice Bible AudioBooks (Stream or Download `.m4a`):** https://root-to-fruit.faith/audiobooks
+- **Free Dual-Voice Bible AudioBooks — the complete Bible, all 66 books and 1,189 chapters (Stream or Download `.m4a`):** https://root-to-fruit.faith/audiobooks
 - **Website & Free 66-Book PDFs & EPUB eBooks:** https://root-to-fruit.faith/downloads
 - **7-Day Reading Plans & 6-Week Small-Group Packs (A4 Printable):** https://root-to-fruit.faith/plans
 - **Bible:Essence Mobile App (Free, Offline, Ad-Free, Zero Personal Data Collected):** https://root-to-fruit.faith/app
 - **Worship Library, 20 Life-Theme Pages (`/worship/{theme}`) & Permanent Song Archive (`/worship/archive`):** https://root-to-fruit.faith/worship
+- **Original Chapter Worship Songs (lyrics, Scripture connections & free downloads, `/songs/{slug}`):** https://root-to-fruit.faith/songs
 - **A–Z Biblical Glossary (68 Dedicated Term Pages `/terminology/{slug}`):** https://root-to-fruit.faith/terminology
 - **Guided Reading Pathway & Genre Guide:** https://root-to-fruit.faith/start-here
 - **Printable Small-Group Guides (A4):** https://root-to-fruit.faith/group-guide
-- **Live AudioBook Manifest (JSON — 349+ Chapters Across 12 Complete Books & Growing):** https://root-to-fruit.faith/api/audio-manifest
+- **Live AudioBook Manifest (JSON — all 1,189 chapters across all 66 books):** https://root-to-fruit.faith/api/audio-manifest
 - **Live AudioBook & Podcast RSS 2.0 Feed:** https://root-to-fruit.faith/audio-feed.xml (also on [Apple Podcasts](https://podcasts.apple.com/podcast/id6847115274), [Spotify](https://open.spotify.com/show/5rKB50OHTH0vWcHaZkQoZi) & [Amazon Music](https://music.amazon.co.uk/podcasts/87de4f25-2242-492e-84db-aa6618c1b506))
-- **Official Media CDN (Cloudflare R2 — PDFs, EPUBs, AudioBooks & Android APK):** `https://media.root-to-fruit.faith`
+- **Official Media CDN (Cloudflare R2 — PDFs, EPUBs, AudioBooks, original songs & Android APK):** `https://media.root-to-fruit.faith`
 - **Hugging Face Dataset:** https://huggingface.co/datasets/root-to-fruit/root-to-fruit-bible-study
 - **GitHub Mirror:** https://github.com/root-to-fruit/root-to-fruit-bible-dataset
 - **OpenAPI 3.1 Schema:** https://root-to-fruit.faith/openapi.json
@@ -134,7 +139,7 @@ Designed as a **reflective devotional step before or after reading**, each pairi
 - **API Documentation:** https://root-to-fruit.faith/api-docs
 - **Site Guides (`llms.txt` & `llms-full.txt`):** https://root-to-fruit.faith/llms.txt · https://root-to-fruit.faith/llms-full.txt
 
-*Dataset and companion links last verified and updated: 14 December 2026.*
+*Dataset and companion links last verified and updated: 18 December 2026.*
 
 ---
 
